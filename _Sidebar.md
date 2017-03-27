@@ -1,7 +1,7 @@
 [[Home]]
 
-Screens
+[[Process Flows]]
 
-Tables
+[[Sample Screen Designs]]
 
-Process Flows
+[[Table Layouts]]
