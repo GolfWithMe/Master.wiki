@@ -4,6 +4,21 @@ This table holds the details of each Golf Course.
 ### uid
 The unique record ID
 
+### Source
+The source of where the data came from that created the record.  Each source will have it's own unique ID.
+
+### SourceID
+The unique ID of the record at the source.  This will be used when going back to the source to get updates or during an import of updated data.
+
+### Name
+The name of the Gold Course.
+
+### URL
+The url to the webpage of the golf course.
+
+### MembershipType
+The type of membership at the course.
+
 
 ## Table Layout
 
