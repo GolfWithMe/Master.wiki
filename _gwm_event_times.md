@@ -1,0 +1,1 @@
+create table akzwy_gwm_event_times (uid int auto_increment, EventID int, Date date, Time time, primary key(uid));
