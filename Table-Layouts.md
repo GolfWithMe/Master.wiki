@@ -13,7 +13,7 @@
 - Holds the list of times that the requester has added to the available selection list.
 
 [[_gwm_group_membership]]
-This table holds all of the information about who has paid to be a member of which groups, the renewal information, did someone else pay for the membership, who pays at renewal, etc.
+- This table holds all of the information about who has paid to be a member of which groups, the renewal information, did someone else pay for the membership, who pays at renewal, etc.
 
 [[_gwm_lists]]
 - This is a list of the lists of values
@@ -22,16 +22,16 @@ This table holds all of the information about who has paid to be a member of whi
 - This is the values for the different lists.
 
 [[_gwm_member_blacklist]]
-This is a table that holds other golfers that a member does not want to play with again.
+- This is a table that holds other golfers that a member does not want to play with again.
 
 [[_gwm_favorite_courses]]
-This is a table that holds the favorite courses for each member.
+- This is a table that holds the favorite courses for each member.
 
 [[_gwm_member_ratings]]
-This table holds ratings of golfers by golfers they have played with.
+- This table holds ratings of golfers by golfers they have played with.
 
 [[_gwm_pay_history]]
-This tables holds a history of all payments made, the amount, who paid, etc.
+- This tables holds a history of all payments made, the amount, who paid, etc.
 
 [[_gwm_profiles]]
 - The user profile for the GWM features.  This data is used for alerting and doing auto public matching.
