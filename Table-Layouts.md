@@ -27,7 +27,7 @@ This is a table that holds other golfers that a member does not want to play wit
 [[_gwm_favorite_courses]]
 This is a table that holds the favorite courses for each member.
 
-[[_gwm_member_Ratings]]
+[[_gwm_member_ratings]]
 This table holds ratings of golfers by golfers they have played with.
 
 [[_gwm_pay_history]]
