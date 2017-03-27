@@ -21,6 +21,15 @@ This table holds all of the information about who has paid to be a member of whi
 [[_gwm_list_values]]
 - This is the values for the different lists.
 
+[[_gwm_member_blacklist]]
+This is a table that holds other golfers that a member does not want to play with again.
+
+[[_gwm_favorite_courses]]
+This is a table that holds the favorite courses for each member.
+
+[[_gwm_member_Ratings]]
+This table holds ratings of golfers by golfers they have played with.
+
 [[_gwm_pay_history]]
 This tables holds a history of all payments made, the amount, who paid, etc.
 
