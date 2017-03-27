@@ -1,0 +1,1 @@
+create table akzwy_gwm_event_invites (uid int auto_increment, EventID int, InviteeID int, primary key(uid));
