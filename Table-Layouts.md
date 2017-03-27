@@ -12,6 +12,18 @@
 [[_gwm_event_times]]
 - Holds the list of times that the requester has added to the available selection list.
 
+[[_gwm_group_membership]]
+This table holds all of the information about who has paid to be a member of which groups, the renewal information, did someone else pay for the membership, who pays at renewal, etc.
+
+[[_gwm_lists]]
+- This is a list of the lists of values
+
+[[_gwm_list_values]]
+- This is the values for the different lists.
+
+[[_gwm_pay_history]]
+This tables holds a history of all payments made, the amount, who paid, etc.
+
 [[_gwm_profiles]]
 - The user profile for the GWM features.  This data is used for alerting and doing auto public matching.
 
