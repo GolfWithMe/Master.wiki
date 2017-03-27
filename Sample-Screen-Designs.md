@@ -1,8 +1,8 @@
 ## Golf With Me Request
 
-[[New request]]
+[[New request Screen]]
 
-[[Member Response]]
+[[Member Response Screen]]
 
 [[Requestor Final Selection]]
 
