@@ -1,0 +1,1 @@
+All content is Copyright 2017, Golf With Me, Inc.  There is no public use license for any material in this repository.
