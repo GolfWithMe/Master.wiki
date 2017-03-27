@@ -1,9 +1,15 @@
 # New tables
 
-## GWMProfiles
+## _gwm_profiles
 
-## GWMRequests
+## _gwm_event
 
-## GWMRequestResponses
+## _gwm_event_times
+
+## _gwm_event_invites
+
+## _gwm_event_responses
+
+## _gwm_courses
 
 # Modified Tables
