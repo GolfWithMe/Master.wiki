@@ -15,6 +15,9 @@
 [[_gwm_group_membership]]
 - This table holds all of the information about who has paid to be a member of which groups, the renewal information, did someone else pay for the membership, who pays at renewal, etc.
 
+[[gwm_group_options]]
+- This table holds additional options for each group.  New options are added in here instead of in the joomla table so that future changes to JomSocial will not affect these other options.
+
 [[_gwm_lists]]
 - This is a list of the lists of values
 
