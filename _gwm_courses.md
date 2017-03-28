@@ -46,6 +46,7 @@ The type of membership at the course.
     | Inserted       | datetime     | YES  |     | NULL    |                |
     | Updated        | datetime     | YES  |     | NULL    |                |
     | Status         | int(11)      | YES  |     | NULL    |                |
+    | HomeGroup      | int(11)      | YES  |     | NULL    |                |
     +----------------+--------------+------+-----+---------+----------------+
     21 rows in set (0.00 sec)
 
