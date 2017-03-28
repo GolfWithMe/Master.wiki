@@ -9,8 +9,14 @@
 [[_gwm_event_invites]]
 - Holds the list of invitees for each event.
 
+[[_gwm_event_responses]]
+- Holds the list of responses from the invitees.
+
 [[_gwm_event_times]]
 - Holds the list of times that the requester has added to the available selection list.
+
+[[_gwm_favorite_courses]]
+- This is a table that holds the favorite courses for each member.
 
 [[_gwm_group_membership]]
 - This table holds all of the information about who has paid to be a member of which groups, the renewal information, did someone else pay for the membership, who pays at renewal, etc.
@@ -27,9 +33,6 @@
 [[_gwm_member_blacklist]]
 - This is a table that holds other golfers that a member does not want to play with again.
 
-[[_gwm_favorite_courses]]
-- This is a table that holds the favorite courses for each member.
-
 [[_gwm_member_ratings]]
 - This table holds ratings of golfers by golfers they have played with.
 
@@ -39,8 +42,10 @@
 [[_gwm_profiles]]
 - The user profile for the GWM features.  This data is used for alerting and doing auto public matching.
 
-[[_gwm_event_responses]]
-- Holds the list of responses from the invitees.
+[[_gwm_zipcodes]]
+- The table holds a list of zip codes.  We store the latitude and longitude of each zip code, when the golf courses for this zip code were last downloaded.
+
+
 
 
 
