@@ -36,6 +36,9 @@
 [[_gwm_member_ratings]]
 - This table holds ratings of golfers by golfers they have played with.
 
+[[_gwm_notifications]]
+- This table holds the public golf with me request notifications for golfers that were matched.
+
 [[_gwm_pay_history]]
 - This tables holds a history of all payments made, the amount, who paid, etc.
 
