@@ -43,6 +43,8 @@ the data and time added
 
 ### status
 Status code, still figuring out the status code meanings
+* 1 is what it is when it is inserted
+* 2 is set when it expires
 
 ### teetime
 The final teetime that was set
