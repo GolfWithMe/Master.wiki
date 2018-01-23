@@ -24,4 +24,4 @@ I think this is the id of the date record
 Status code for the entry, still not sure of the values.  Looks like 0, 1 and 2 are valid values.
 * 1 - looks to be accepted
 * 2 - Requester accepted this person to play
-* 0 - I think this means that neither the requestee has responded and the requestor has not accepted.
+* 0 - I think this means that neither the requestee has responded and the requestor has not accepted.  It could also mean they were rejected to play, still figuring this one out.
