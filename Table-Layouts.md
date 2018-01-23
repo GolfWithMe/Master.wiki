@@ -49,7 +49,14 @@
 - The table holds a list of zip codes.  We store the latitude and longitude of each zip code, when the golf courses for this zip code were last downloaded.
 
 
+# New tables added by developer
+[[_gwm_group_schedule_member]]
 
+[[_gwm_group_schedule]]
+
+[[_gwm_group_schedule_date]]
+
+[[_gwm_group_schedule_accept]]
 
 
 # Modified Tables
