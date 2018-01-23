@@ -6,3 +6,5 @@ Golf With Me Documentation Wiki
 
 [[Table Layouts]]
 
+[[File Locations and Descriptions]]
+
