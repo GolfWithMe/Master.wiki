@@ -22,8 +22,9 @@
     | RequestorSexPreference | int(11)      | YES  |     | NULL    |                |
     | RequestorAge           | int(11)      | YES  |     | NULL    |                |
     | RequestorHandicap      | int(11)      | YES  |     | NULL    |                |
+    | RequestorAgePreference | int(11)      | YES  |     | NULL    |                |
     +------------------------+--------------+------+-----+---------+----------------+
-    21 rows in set (0.00 sec)
+    22 rows in set (0.00 sec)
 
 ### id
 unique id of record
