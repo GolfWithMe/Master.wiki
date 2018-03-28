@@ -60,4 +60,6 @@
 
 [[_gwm_golfers_schedule]]
 
+[[_gwm_golfers_schedule_date]]
+
 # Modified Tables
