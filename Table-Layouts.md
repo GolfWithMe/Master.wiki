@@ -62,4 +62,8 @@
 
 [[_gwm_golfers_schedule_date]]
 
+[[_gwm_golfers_schedule_accept]]
+
+[[_gwm_golfers_schedule_member]]
+
 # Modified Tables
